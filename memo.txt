@@ -7,4 +7,5 @@ local line
 local line ****
 いま（13:25）、編集してみました！
 branch line
+pr test line github: conflict line
 pr test line `!"#$'()(&)&
