@@ -9,3 +9,4 @@ local line
 branch line
 pr test line
 squash-1
+squash-2
