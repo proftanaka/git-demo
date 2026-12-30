@@ -9,3 +9,4 @@ local line
 branch line
 pr test line
 merge-1
+merge-2
