@@ -9,3 +9,4 @@ local line
 branch line
 pr test line
 rebase-1
+rebase-2
