@@ -2,6 +2,5 @@ first line
 second line
 local line ****
 いま（13:25）、編集してみました！
-branch line
 pr test line github: conflict line
-local time 2026/12/30 23:50
+local time 2026/12/30 23:50 *****
