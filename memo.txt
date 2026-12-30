@@ -9,3 +9,4 @@ local line ****
 branch line
 pr test line github: conflict line
 pr test line `!"#$'()(&)&
+pr test line !"#$%'(())(('%&%
